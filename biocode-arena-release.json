@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "a740f3b61707399b0033aba85aad6040e7749ccb01c925a365299c357f42511b",
+  "bench": "binning",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.12",
+    "development_id": "20261120T194928509301_binning_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "0f85c752a934a5713de38bd0936a9085f1e5f8e0c35ba0188e454d86423140dc",
+    "mode": "agent",
+    "model": "gemini-4-neon-xhigh",
+    "original_receipt_sha256": "84b8278744d557582cef555fba8b62c03d119553683a36ce4c44b9bb86808d5e",
+    "prompt_sha256": "4d845a1eefe5f8072701031d20cb2b730855bbb3cf9da1feedd7947097ecbf33",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "KestrelBin"
+}
